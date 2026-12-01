@@ -1,0 +1,8 @@
+{
+  "name": "matrix-fade",
+  "version": "0.1.0",
+  "license": "MIT",
+  "author": { "name": "DamienDu91" },
+  "description": "Matrix rain theme that fades as your usage limits fill up. | Thème Matrix : la pluie s'éteint à mesure que vos limites d'usage se remplissent.",
+  "types": "./types/index.d.ts"
+}
